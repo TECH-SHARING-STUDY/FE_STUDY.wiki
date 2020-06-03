@@ -6,3 +6,4 @@
 
 ### 2주차(0605)
 - [Generator는 Babel이 어떻게 transpile할까?(이규종)](https://github.com/WooYeonSeo/FE_STUDY/wiki/2%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C-%EC%9D%B4%EA%B7%9C%EC%A2%85)
+- [Deno에 대해 알아보자(최형준)](https://kjwsx23.tistory.com/533)
