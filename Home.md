@@ -12,3 +12,4 @@
 
 ### 3주차(0611)
 - [WebRTC 프로토콜(조찬기)](https://changicho.tistory.com/20)
+- [KAFKA intro(우연서)](https://velog.io/@yeonseo07/apachKafkaintro)
