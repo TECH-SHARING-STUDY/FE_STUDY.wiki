@@ -13,3 +13,4 @@
 ### 3주차(0611)
 - [WebRTC 프로토콜(조찬기)](https://changicho.tistory.com/20)
 - [KAFKA intro(우연서)](https://velog.io/@yeonseo07/apachKafkaintro)
+- [팩토리 메서드와 추상 팩토리(김희라)](https://github.com/TeamCrazyPerformance/tcp-web/files/4767392/factory.pdf)
