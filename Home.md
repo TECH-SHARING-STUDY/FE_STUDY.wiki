@@ -16,4 +16,4 @@
 - [팩토리 메서드와 추상 팩토리(김희라)](https://github.com/TeamCrazyPerformance/tcp-web/files/4767392/factory.pdf)
 
 ### 4주차(0619)
-- [RxJS 맛보기](https://github.com/WooYeonSeo/FE_STUDY/wiki/4%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C-%EC%A0%84%ED%98%95%EC%A7%84)
+- [RxJS 맛보기(전형진)](https://github.com/WooYeonSeo/FE_STUDY/wiki/4%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C-%EC%A0%84%ED%98%95%EC%A7%84)
