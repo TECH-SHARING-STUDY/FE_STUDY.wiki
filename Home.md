@@ -17,4 +17,4 @@
 
 ### 4주차(0619)
 - [RxJS 맛보기(전형진)](https://github.com/WooYeonSeo/FE_STUDY/wiki/4%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C-%EC%A0%84%ED%98%95%EC%A7%84)
-- [class문법은 syntax sugar??](https://velog.io/@kyujonglee/Javascript-class-%EC%84%A4%ED%83%95%EB%AC%B8%EB%B2%95)
+- [class문법은 syntax sugar??(이규종)](https://velog.io/@kyujonglee/Javascript-class-%EC%84%A4%ED%83%95%EB%AC%B8%EB%B2%95)
