@@ -22,3 +22,4 @@
 
 ### 6주차(0703)
 - [Observable vs Promise(전형진)](https://github.com/WooYeonSeo/FE_STUDY/wiki/6%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C-%EC%A0%84%ED%98%95%EC%A7%84)
+- [asyncIterator 살펴보기(이규종)](https://velog.io/@kyujonglee/asyncIterator-%EC%82%B4%ED%8E%B4%EB%B3%B4%EA%B8%B0)
