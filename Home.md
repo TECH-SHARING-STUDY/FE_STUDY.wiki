@@ -24,3 +24,6 @@
 - [Observable vs Promise(전형진)](https://github.com/WooYeonSeo/FE_STUDY/wiki/6%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C-%EC%A0%84%ED%98%95%EC%A7%84)
 - [asyncIterator 살펴보기(이규종)](https://velog.io/@kyujonglee/asyncIterator-%EC%82%B4%ED%8E%B4%EB%B3%B4%EA%B8%B0)
 - [포폴+과제후기+http완전분석(우연서)](https://www.notion.so/dobbyisfreee/6-b2ee7cfed4a3403d9bd0cce8aa8a611d)
+
+### 7주차(0708)
+- [Media Query에 대해 알아보자](https://kjwsx23.tistory.com/542)
