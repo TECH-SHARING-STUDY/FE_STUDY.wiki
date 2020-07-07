@@ -26,4 +26,4 @@
 - [포폴+과제후기+http완전분석(우연서)](https://www.notion.so/dobbyisfreee/6-b2ee7cfed4a3403d9bd0cce8aa8a611d)
 
 ### 7주차(0708)
-- [Media Query에 대해 알아보자](https://kjwsx23.tistory.com/542)
+- [Media Query에 대해 알아보자(최형준)](https://kjwsx23.tistory.com/542)
