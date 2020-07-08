@@ -66,7 +66,7 @@ for (let i = 0 ; i < 10 ; i++) {
 ### 웹 서비스에 들어가는 캐시들
 
 
-![image](https://user-images.githubusercontent.com/22452742/86880755-1eee2e80-c128-11ea-8e4f-6cfc2d490ef6.png)
+![image](https://user-images.githubusercontent.com/22452742/86881446-56a9a600-c129-11ea-894b-d51b04a4d69f.png)
 
 
 
