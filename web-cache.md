@@ -73,8 +73,7 @@ for (let i = 0 ; i < 10 ; i++) {
 ### 웹 서비스에 사용하는 캐시들
 
 
-![image](https://user-images.githubusercontent.com/22452742/86881446-56a9a600-c129-11ea-894b-d51b04a4d69f.png)
-
+![image](https://user-images.githubusercontent.com/22452742/86890173-df2f4300-c137-11ea-9547-c7809dc4b0d2.png)
 
 
 캐싱은 웹 브라우저부터 웹서버와 하드디스크 및 CPU에 이르기까지 모든 곳에 적용된다.
