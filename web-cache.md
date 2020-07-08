@@ -334,6 +334,7 @@ Cache-Control: max-age=31536000
 <br/>
 
 
+
 ### 📌  　 참고, 더 읽어보면 좋을 것들
 
 [MDN - HTTP caching](https://developer.mozilla.org/ko/docs/Web/HTTP/Caching)
@@ -354,4 +355,9 @@ Cache-Control: max-age=31536000
 
 [Caching Tutorial](https://www.mnot.net/cache_docs/)
 
+[Express.js 서버는 왜 304를 반환하는 걸까?](https://huns.me/development/2306)
+
+[Express.static()](http://expressjs.com/en/5x/api.html#express.static)
+
+[Module ngx_http_headers_module](http://nginx.org/en/docs/http/ngx_http_headers_module.html#expires)
 
