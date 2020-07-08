@@ -1,15 +1,17 @@
 # 캐시에 대해 알아봅시다 - 웹 캐시, 브라우저 캐시 
 
+<br/>
+<br/> 
 
-## 들어가며 - 캐시 
+## 들어가며
 
-### 배경 
+### 🎒  　 캐시 배경 
 
 ##### 1. 파레토의 법칙 `2 대 8 법칙`
 
  원인 중 상위 20% 가 전체 결과의 80% 를 만든다
 
-
+<br/>
 
 ##### 2. 지역성의 원리
 
@@ -24,20 +26,23 @@
 
 
 ```js
+/*
+시간 지역성 - 배열의 원소에 접근하는 인덱스로 사용되는 변수 i
+공간 지역성 - 배열의 0 ~ 9 번 째 요소 
+*/
+
 const arr = [];
 
 for (let i = 0 ; i < 10 ; i++) {
   arr[i] = i;
 }
-/*
-배열의 원소에 접근하는 인덱스로 사용되는 변수 i - 시간 지역성
-배열의 0 ~ 9 번 째 요소 - 공간 지역성  
-*/
+
 ```
+<br/>
+<br/>
+<br/>
 
-
-
-### 캐시란?
+### 📌  　 캐시란?
 
 ##### 하드웨어에서 
 
@@ -61,9 +66,11 @@ for (let i = 0 ; i < 10 ; i++) {
 
 하드웨어, 운영체제, 웹 브라우저, 웹 애플리케이션 등에서 다양하게 사용
 
+<br/>
+<br/>
+<br/>
 
-
-### 웹 서비스에 들어가는 캐시들
+### 웹 서비스에 사용하는 캐시들
 
 
 ![image](https://user-images.githubusercontent.com/22452742/86881446-56a9a600-c129-11ea-894b-d51b04a4d69f.png)
@@ -73,10 +80,13 @@ for (let i = 0 ; i < 10 ; i++) {
 캐싱은 웹 브라우저부터 웹서버와 하드디스크 및 CPU에 이르기까지 모든 곳에 적용된다.
 
 
+<br/>
+<br/>
+<br/>
 
 ## 웹 캐시
 
-네트워크를 통해 무언가를 가져오는 작업은 느린 동시에 비용도 많이 든다. 클라이언트의 요청과 응답의 복사본을 저장했다가 동일한 URL에 대한 요청이 있으면 서버에 다시 요청하지 않고, 저장해 둔 리소스를 서빙하거나 재사용하는 것을 웹 캐시(web cache)라 한다 
+네트워크를 통해 무언가를 가져오는 작업은 느린 동시에 비용도 많이 든다. 클라이언트의 요청과 응답의 복사본을 저장했다가 동일한 URL에 대한 요청이 있으면 서버에 다시 요청하지 않고, 저장해 둔 리소스를 서빙하거나 재사용하는 것을 `웹 캐시(web cache)`라 한다 
 
 
 
@@ -91,7 +101,9 @@ for (let i = 0 ; i < 10 ; i++) {
 
 CDN (Contents Delivery Network), Proxy Server (Forward Proxy, Reverse Proxy, web accelerator  ···. ), load balancer, browser cache···.
 
-
+<br/>
+<br/>
+<br/>
 
 ### private cache, shared cache
 
@@ -107,11 +119,13 @@ CDN (Contents Delivery Network), Proxy Server (Forward Proxy, Reverse Proxy, web
 
 다수의 사용자를 위한 캐시이다. 인기글 같이 많이 조회가 되는 리소스들을 저장한다. 
 
+<br/>
+<br/>
+<br/>
 
+### 📌  　  캐시의 대상
 
-### 캐시의 대상
-
-캐시 키  : 요청 메서드 + 대상 URI `GET /files`
+캐시 키  : 요청 메서드 + 대상 URI  　  　  `GET /files`
 
 - GET 요청의 성공한 결과: HTML, JS, CSS, 이미지 등 정적 리소스 파일에 대한 `GET` 요청이 성공했을 때의 결과 `200 OK`
 - 영구적인 리다이렉트: `301` 응답
@@ -119,9 +133,11 @@ CDN (Contents Delivery Network), Proxy Server (Forward Proxy, Reverse Proxy, web
 - 완전하지 않은 결과 : `206` (부분적인 컨텐츠) 응답
 - 캐시 키로 사용하기에 적절한 무언가가 정의된 경우의 `GET` 이외의 응답 (?)
 
+<br/>
+<br/>
+<br/>
 
-
-# 브라우저 캐시
+## 📋   　 브라우저 캐시
 
 ![image-20200708114852209](https://user-images.githubusercontent.com/22452742/86880905-61177000-c128-11ea-8039-f490b70c766a.png)
 
@@ -147,9 +163,12 @@ CDN (Contents Delivery Network), Proxy Server (Forward Proxy, Reverse Proxy, web
 >
 > 😃 브라우저가 어떻게 정하는지는 모르겠음 
 
+<br/>
+<br/>
+<br/>
 
 
-### 기본적인 동작 원리
+### 📌  　  기본적인 동작 원리
 
 ![HTTP 요청](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/images/http-request.png?hl=ko)
 
@@ -171,9 +190,11 @@ ETag나 Last-modified 가 응답 헤더에 없다면, 일반적으로 캐시할 
 
 캐시에서 유효 시간과 검증은 컨텐츠를 재사용에 있어 중요하다. 캐시에서 유효기간이 만료되었을 경우, 서버에서 새로운 리소스를 응답받아 사용할 수 있지만, 유효성 검사를 통해 리소스가 변경되지 않았을 경우 캐시된 응답을 사용한다. 
 
+<br/>
+<br/>
+<br/>
 
-
-### 캐시 제어
+### 📌  　 캐시 제어
 
 HTTP/1.1 스펙에서 **요청 헤더와 응답 헤더의 조합**으로 제어한다. 
 
@@ -181,7 +202,7 @@ HTTP/1.1 스펙에서 **요청 헤더와 응답 헤더의 조합**으로 제어�
 
 
 
-### Cache-Control
+### 📌 　 Cache-Control
 
 #### 캐시하지 않음
 
@@ -233,9 +254,11 @@ Cache-Control: max-age=60
 
 캐시한 응답을 사용할 수 있는 최대 시간 (초)이다. 위의 경우 60초 동안 캐시되어 재사용할 수 있다. 
 
+<br/>
+<br/>
+<br/>
 
-
-### 유효성 검사 
+### 📌  　 유효성 검사 
 
 ![etag](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/images/http-cache-control.png?hl=ko)
 
@@ -271,17 +294,21 @@ Cache-control: max-age=N
 >
 >= ( Date 헤더 - Last-Modified 헤더 ) / 10 
 
+<br/>
+<br/>
+<br/>
 
-
-### 캐시 정책 
+### 📌  　 캐시 정책 
 
 ![캐시 정책 ](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/images/http-cache-decision-tree.png?hl=ko)
 
 최대한 많은 응답을 최대한 길게 캐시하고, 각 응답에 재검증이 가능하도록 유효성 검사를 하자! 
 
+<br/>
+<br/>
+<br/>
 
-
-### 최대한 캐시된 리소스를 사용하면서, 웹페이지 업데이트시 캐시된 응답을 무시하고 싶다 
+### 📌  　 최대한 캐시된 리소스를 사용하면서, 웹페이지 업데이트시 캐시된 응답을 무시하고 싶다 
 
 ```
 Cache-Control: max-age=31536000
@@ -303,9 +330,12 @@ Cache-Control: max-age=31536000
 
   CDN 등이 캐시할 수 있다. 위의 경우에 CSS가 업데이트되면 html 내의 URL도 변경되기 때문에 1년이라는 긴 시간후에 만료되도록 설정할 수 있다. 
 
+<br/>
+<br/>
+<br/>
 
 
-### 참고, 더 읽어보면 좋을 것들
+### 📌  　 참고, 더 읽어보면 좋을 것들
 
 [MDN - HTTP caching](https://developer.mozilla.org/ko/docs/Web/HTTP/Caching)
 
@@ -313,7 +343,7 @@ Cache-Control: max-age=31536000
 
 [웹 캐쉬- 갓대희의 작은공간](https://goddaehee.tistory.com/171)
 
-[HTTP 캐싱]()(https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/http-caching?hl=ko)
+[HTTP 캐싱](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/http-caching?hl=ko)
 
 [웹 캐싱의 숨겨진 요소들](https://mingrammer.com/translation-the-hidden-components-of-web-caching/)
 
