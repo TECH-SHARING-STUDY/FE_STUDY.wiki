@@ -28,3 +28,4 @@
 ### 7주차(0708)
 - [Media Query에 대해 알아보자(최형준)](https://kjwsx23.tistory.com/542)
 - [캐시에 대해 알아보자 - 웹 캐시, 브라우저 캐시](https://github.com/WooYeonSeo/FE_STUDY/wiki/web-cache)
+- [프론트 개발에 필요한 UI 개발 지식](https://github.com/WooYeonSeo/FE_STUDY/files/4888846/_.UI.pdf)
