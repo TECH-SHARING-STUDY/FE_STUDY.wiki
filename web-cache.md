@@ -1,7 +1,6 @@
 # 캐시에 대해 알아봅시다 - 웹 캐시, 브라우저 캐시 
 
 
-
 ## 들어가며 - 캐시 
 
 ### 배경 
@@ -310,6 +309,8 @@ Cache-Control: max-age=31536000
 
 [MDN - HTTP caching](https://developer.mozilla.org/ko/docs/Web/HTTP/Caching)
 
+[브라우저의_캐시_매커니즘](https://github.com/genie-youn/TIL/blob/master/Browser/%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%9D%98_%EC%BA%90%EC%8B%9C_%EB%A7%A4%EC%BB%A4%EB%8B%88%EC%A6%98.md)
+
 [웹 캐쉬- 갓대희의 작은공간](https://goddaehee.tistory.com/171)
 
 [HTTP 캐싱]()(https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/http-caching?hl=ko)
@@ -319,6 +320,8 @@ Cache-Control: max-age=31536000
 [웹 캐시(WEB Cache)란 무엇인가?](https://hahahoho5915.tistory.com/33)
 
 [The hidden components of Web Caching](https://www.freecodecamp.org/news/the-hidden-components-of-web-caching-970854fe2c49/)
+
+[[10분 테코톡] 🐻큰곰의 Cache](https://www.youtube.com/watch?v=c33ojJ7kE7M&t=4s)
 
 
 
