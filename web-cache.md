@@ -298,7 +298,7 @@ Cache-control: max-age=N
 <br/>
 <br/>
 
-### 📌  　 캐시 정책 
+### 📌  　 어떻게 캐시 헤더를 구성할까  
 
 ![캐시 정책 ](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/images/http-cache-decision-tree.png?hl=ko)
 
