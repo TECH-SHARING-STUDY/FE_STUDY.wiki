@@ -33,3 +33,4 @@
 ### 8주차(0715)
 - [CORS(전형진)](https://velog.io/@logqwerty/CORS)
 - [instanceof의 동작방식(이규종)](https://velog.io/@kyujonglee/Javascript-instanceof%EC%9D%98-%EB%8F%99%EC%9E%91%EB%B0%A9%EC%8B%9D)
+- [클린코드-새롭게 알게 된 것들(우연서)](https://github.com/WooYeonSeo/FE_STUDY/blob/master/%5BFE%E1%84%89%E1%85%B3%E1%84%90%E1%85%A5%E1%84%83%E1%85%B5%5D%E1%84%8F%E1%85%B3%E1%86%AF%E1%84%85%E1%85%B5%E1%86%AB%E1%84%8F%E1%85%A9%E1%84%83%E1%85%B3_%E1%84%89%E1%85%A2%E1%84%85%E1%85%A9%E1%86%B8%E1%84%80%E1%85%A6_%E1%84%8B%E1%85%A1%E1%86%AF%E1%84%80%E1%85%A6_%E1%84%83%E1%85%AC%E1%86%AB_%E1%84%80%E1%85%A5%E1%86%BA%E1%84%83%E1%85%B3%E1%86%AF(%E1%84%8B%E1%85%AE%E1%84%8B%E1%85%A7%E1%86%AB%E1%84%89%E1%85%A5).pdf)
