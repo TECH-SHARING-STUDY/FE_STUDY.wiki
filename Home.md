@@ -32,3 +32,4 @@
 
 ### 8주차(0715)
 - [CORS(전형진)](https://velog.io/@logqwerty/CORS)
+- [instanceof의 동작방식(이규종)](https://velog.io/@kyujonglee/Javascript-instanceof%EC%9D%98-%EB%8F%99%EC%9E%91%EB%B0%A9%EC%8B%9D)
