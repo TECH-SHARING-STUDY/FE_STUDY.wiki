@@ -38,3 +38,4 @@
 
 ### 9주차(0722)
 - [내가 리덕스를 쓰지 않는 이유](https://kjwsx23.tistory.com/552)
+- [웹 성능 최적화](https://hackmd.io/FLiUGoOFRNGbONzKkn2Upw)
