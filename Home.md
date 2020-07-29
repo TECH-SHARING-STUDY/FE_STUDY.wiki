@@ -41,4 +41,4 @@
 - [웹 성능 최적화(임태현)](https://hackmd.io/FLiUGoOFRNGbONzKkn2Upw)
 
 ### 10주차(0729)
-- [URL, 리소스, HTTP 메시지(김상민)](https://velog.io/@smkim2339/http1)
+- [URL과 리소스, HTTP 메시지(김상민)](https://velog.io/@smkim2339/http1)
