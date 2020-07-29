@@ -43,3 +43,4 @@
 ### 10주차(0729)
 - [URL과 리소스, HTTP 메시지(김상민)](https://velog.io/@smkim2339/http1)
 - [react 렌더링 속도개선 해보기(우연서)](https://velog.io/@yeonseo07/ReactRenderingSpeed)
+- [예제로 정리하는 Job Queue와 Event Loop(이규종)](https://velog.io/@kyujonglee/%EC%98%88%EC%A0%9C%EB%A1%9C-%EC%9D%B4%ED%95%B4%ED%95%98%EB%8A%94-JobQueue%EC%99%80-Event-Loop)
