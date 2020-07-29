@@ -42,3 +42,4 @@
 
 ### 10주차(0729)
 - [URL과 리소스, HTTP 메시지(김상민)](https://velog.io/@smkim2339/http1)
+- [react 렌더링 속도개선 해보기(우연서)](https://velog.io/@yeonseo07/ReactRenderingSpeed)
