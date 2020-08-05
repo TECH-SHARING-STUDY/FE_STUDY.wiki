@@ -1,4 +1,5 @@
 ### [주제 참고 링크](https://github.com/TECH-SHARING-STUDY/FE_STUDY/wiki/%EA%B8%B0%EC%88%A0%EA%B3%B5%EC%9C%A0-%EC%A3%BC%EC%A0%9C-%EC%B0%B8%EA%B3%A0)
+### [발표 피드백 노션 링크](https://www.notion.so/dobbyisfreee/FE-3ac3aa727940449d85e92355444e59c1)
 
 # 📒발표자료
 
