@@ -53,4 +53,4 @@
 - [HTTPS 알아보기(전형진)](https://velog.io/@logqwerty/HTTPS%EB%A5%BC-%EC%95%8C%EC%95%84%EB%B3%B4%EC%9E%90)
 
 ### 12주차(0820)
-- [AOT: Angular 컴파일러(김상민)](https://velog.io/@smkim2339/http1)
+- [AOT: Angular 컴파일러(김상민)](https://github.com/sangminK/myDocument/tree/master/Angular)
