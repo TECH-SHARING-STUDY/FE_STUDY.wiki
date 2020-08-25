@@ -54,3 +54,6 @@
 
 ### 12주차(0820)
 - [AOT: Angular 컴파일러(김상민)](https://github.com/sangminK/myDocument/tree/master/Angular)
+
+### 13주차(0826)
+- [Input Element Event(최형준)](https://kjwsx23.tistory.com/557)
