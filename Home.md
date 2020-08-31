@@ -56,4 +56,7 @@
 - [AOT: Angular 컴파일러(김상민)](https://github.com/sangminK/myDocument/tree/master/Angular)
 
 ### 13주차(0826)
+- [우아한 TS 리뷰(공통)](https://www.notion.so/dobbyisfreee/TS-5befb306e0a249cab99fd8b3272669a4)
+
+### 14주차
 - [Input Element Event(최형준)](https://kjwsx23.tistory.com/557)
