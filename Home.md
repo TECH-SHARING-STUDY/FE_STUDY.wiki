@@ -60,3 +60,4 @@
 
 ### 14주차
 - [Input Element Event(최형준)](https://kjwsx23.tistory.com/557)
+- [Enum vs as const(전형진)](https://velog.io/@logqwerty/Enum-vs-as-const)
