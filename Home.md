@@ -61,3 +61,6 @@
 ### 14주차
 - [Input Element Event(최형준)](https://kjwsx23.tistory.com/557)
 - [Enum vs as const(전형진)](https://velog.io/@logqwerty/Enum-vs-as-const)
+
+### 15주차
+- [Redux 속을 까봅시다.(전형진)](https://github.com/TECH-SHARING-STUDY/FE_STUDY/files/5415387/redux.pdf)
