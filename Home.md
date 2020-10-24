@@ -65,3 +65,6 @@
 ### 15주차
 - [Redux 속을 까봅시다.(전형진)](https://github.com/TECH-SHARING-STUDY/FE_STUDY/files/5415387/redux.pdf)
 - [csp header(우연서)](https://github.com/WooYeonSeo/CSP-Mock)
+
+### 16주차
+- [React Native Insight(최형준)](https://kjwsx23.tistory.com/576)
