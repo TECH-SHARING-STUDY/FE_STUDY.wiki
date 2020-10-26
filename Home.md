@@ -62,10 +62,10 @@
 - [Input Element Event(최형준)](https://kjwsx23.tistory.com/557)
 - [Enum vs as const(전형진)](https://velog.io/@logqwerty/Enum-vs-as-const)
 
-### 15주차
+### 15주차(1021)
 - [Redux 속을 까봅시다.(전형진)](https://github.com/TECH-SHARING-STUDY/FE_STUDY/files/5415387/redux.pdf)
 - [csp header(우연서)](https://github.com/WooYeonSeo/CSP-Mock)
 
-### 16주차
+### 16주차(1028)
 - [React Native Insight(최형준)](https://kjwsx23.tistory.com/576)
 - [redux-thunk, redux-saga 이용하기(이규종)](https://velog.io/@kyujonglee/redux-thunk-redux-saga-%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0)
