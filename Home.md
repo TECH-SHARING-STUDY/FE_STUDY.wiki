@@ -68,3 +68,4 @@
 
 ### 16주차
 - [React Native Insight(최형준)](https://kjwsx23.tistory.com/576)
+- [redux-thunk, redux-saga 이용하기(이규종)](https://velog.io/@kyujonglee/redux-thunk-redux-saga-%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0)
