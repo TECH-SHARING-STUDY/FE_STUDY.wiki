@@ -69,3 +69,8 @@
 ### 16주차(1028)
 - [React Native Insight(최형준)](https://kjwsx23.tistory.com/576)
 - [redux-thunk, redux-saga 이용하기(이규종)](https://velog.io/@kyujonglee/redux-thunk-redux-saga-%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0)
+
+### 17주차(1104)
+
+### 18주차(1111)
+- [상태에 의존하는 switch 리팩토링(최형준)](https://www.notion.so/switch-16a3d81e08104d818698990364fb4f3b)
