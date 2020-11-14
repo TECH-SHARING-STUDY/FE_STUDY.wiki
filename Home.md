@@ -71,6 +71,7 @@
 - [redux-thunk, redux-saga 이용하기(이규종)](https://velog.io/@kyujonglee/redux-thunk-redux-saga-%EC%9D%B4%EC%9A%A9%ED%95%98%EA%B8%B0)
 
 ### 17주차(1104)
+- [Sum Type (서로소 유니온 타입) 그리고 패턴매칭(홍태의)](https://velog.io/@teihong93/Sum-Type-%EC%84%9C%EB%A1%9C%EC%86%8C-%EC%9C%A0%EB%8B%88%EC%98%A8-%ED%83%80%EC%9E%85-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%ED%8C%A8%ED%84%B4%EB%A7%A4%EC%B9%AD)
 
 ### 18주차(1111)
 - [상태에 의존하는 switch 리팩토링(최형준)](https://www.notion.so/switch-16a3d81e08104d818698990364fb4f3b)
