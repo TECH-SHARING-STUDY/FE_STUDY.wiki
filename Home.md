@@ -75,3 +75,6 @@
 
 ### 18주차(1111)
 - [상태에 의존하는 switch 리팩토링(최형준)](https://www.notion.so/switch-16a3d81e08104d818698990364fb4f3b)
+
+### n주차(1203)
+- [JWT](https://www.notion.so/JSON-Web-Token-f805951de42648d69f99b6bb3aaa38a7)
