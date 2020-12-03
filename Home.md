@@ -72,9 +72,10 @@
 
 ### 17주차(1104)
 - [Sum Type (서로소 유니온 타입) 그리고 패턴매칭(홍태의)](https://velog.io/@teihong93/Sum-Type-%EC%84%9C%EB%A1%9C%EC%86%8C-%EC%9C%A0%EB%8B%88%EC%98%A8-%ED%83%80%EC%9E%85-%EA%B7%B8%EB%A6%AC%EA%B3%A0-%ED%8C%A8%ED%84%B4%EB%A7%A4%EC%B9%AD)
-
+- [relay 연습중1](https://www.notion.so/dobbisnotfree/Copy-of-relay-fragment-f65e5d184ec0481ea9abbaf1a07b0ab7)
 ### 18주차(1111)
 - [상태에 의존하는 switch 리팩토링(최형준)](https://www.notion.so/switch-16a3d81e08104d818698990364fb4f3b)
 
 ### n주차(1203)
 - [JWT](https://www.notion.so/JSON-Web-Token-f805951de42648d69f99b6bb3aaa38a7)
+- [relay 연습중](https://www.notion.so/dobbisnotfree/Relay-with-graphql-8caa327a0ba941c49b17546e704156e5)
