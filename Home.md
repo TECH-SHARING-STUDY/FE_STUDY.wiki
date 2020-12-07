@@ -79,3 +79,7 @@
 ### n주차(1203)
 - [JWT](https://www.notion.so/JSON-Web-Token-f805951de42648d69f99b6bb3aaa38a7)
 - [relay 연습중](https://www.notion.so/dobbisnotfree/Relay-with-graphql-8caa327a0ba941c49b17546e704156e5)
+
+### n+1주차(1209)
+
+- [Symbol & React](https://github.com/TECH-SHARING-STUDY/FE_STUDY/wiki/Symbol)
