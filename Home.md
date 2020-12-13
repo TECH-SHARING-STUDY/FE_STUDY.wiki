@@ -76,9 +76,13 @@
 ### 18주차(1111)
 - [상태에 의존하는 switch 리팩토링(최형준)](https://www.notion.so/switch-16a3d81e08104d818698990364fb4f3b)
 
+### n-1 주차
+- [PWA & 서비스워커](https://velog.io/@teihong93/PWA-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%9B%8C%EC%BB%A4)
+
 ### n주차(1203)
 - [JWT](https://www.notion.so/JSON-Web-Token-f805951de42648d69f99b6bb3aaa38a7)
 - [relay 연습중](https://www.notion.so/dobbisnotfree/Relay-with-graphql-8caa327a0ba941c49b17546e704156e5)
+- [Promise 구현하기](https://velog.io/@teihong93/Promise-%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0-1)
 
 ### n+1주차(1209)
 
