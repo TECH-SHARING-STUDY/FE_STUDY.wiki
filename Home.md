@@ -95,3 +95,4 @@
 ### n+3주차 (1223)
 
 - [쓰로틀링&디바운싱(조찬기)](https://github.com/TECH-SHARING-STUDY/FE_STUDY/wiki/throtling&debouncing)
+- [flux가 쏘아올린 작은 공](https://www.notion.so/atercatus/flux-8ff6787ee5b64de2b1e07f7d06f4a6a0)
