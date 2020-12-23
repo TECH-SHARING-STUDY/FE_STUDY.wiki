@@ -94,4 +94,4 @@
 
 ### n+3주차 (1223)
 
-- [쓰로틀링&디바운싱](https://github.com/TECH-SHARING-STUDY/FE_STUDY/wiki/throtling&debouncing)
+- [쓰로틀링&디바운싱(조찬기)](https://github.com/TECH-SHARING-STUDY/FE_STUDY/wiki/throtling&debouncing)
