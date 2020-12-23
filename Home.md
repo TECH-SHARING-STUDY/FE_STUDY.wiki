@@ -86,8 +86,12 @@
 
 ### n+1주차(1209)
 
-- [Symbol & React](https://github.com/TECH-SHARING-STUDY/FE_STUDY/wiki/Symbol)
+- [Symbol & React (조찬기)](https://github.com/TECH-SHARING-STUDY/FE_STUDY/wiki/Symbol)
 
 ### n+2주차 (1216)
 
 - [Jsonnet(최형준)](https://www.notion.so/Jsonnet-9564ad9ce8d54cf9ba6bdbe394e98a85)
+
+### n+3주차 (1223)
+
+- [쓰로틀링&디바운싱](https://github.com/TECH-SHARING-STUDY/FE_STUDY/wiki/throtling&debouncing)
